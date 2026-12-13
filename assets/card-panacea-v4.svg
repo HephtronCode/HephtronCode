@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="240" viewBox="0 0 460 240" role="img" aria-label="Panacea EMR — Hospital management and clinical compliance">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111d24"/>
+      <stop offset="100%" stop-color="#0a0e14"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="240" rx="12" fill="url(#pBg)" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="24" y="36" font-family="'IBM Plex Mono', monospace" font-size="11" font-weight="700" fill="#5FB8A6" letter-spacing="1.2">HEALTHTECH // HIPAA-READY EMR</text>
+  <text x="24" y="66" font-family="Georgia, serif" font-size="24" fill="#E9E7E0">Panacea EMR</text>
+
+  <!-- Animated clinical ECG pulse line -->
+  <rect x="24" y="90" width="412" height="84" rx="10" fill="#0a0e14" stroke="#5FB8A6" stroke-opacity="0.28"/>
+  <path d="M 40 134 L 130 134 L 152 134 L 166 106 L 182 158 L 198 122 L 212 134 L 310 134 L 324 114 L 338 150 L 352 134 L 420 134" fill="none" stroke="#5FB8A6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85"/>
+  <circle r="4" fill="#D9A05B">
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M 40 134 L 130 134 L 152 134 L 166 106 L 182 158 L 198 122 L 212 134 L 310 134 L 324 114 L 338 150 L 352 134 L 420 134"/>
+  </circle>
+
+  <text x="24" y="208" font-family="'IBM Plex Mono', monospace" font-size="11" fill="#7E8A9A">REACT 19 · NODE.JS · MONGODB · DOCKER</text>
+</svg>

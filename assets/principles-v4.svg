@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="132" viewBox="0 0 960 132" role="img" aria-label="Engineering principles: 2 a.m. resilience, medallion rigor, editorial craft">
+  <defs>
+    <style>
+      .tag { font-family: 'IBM Plex Mono', 'Courier New', monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; }
+      .title { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #E9E7E0; }
+      .body { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #9AA5B4; }
+    </style>
+  </defs>
+
+  <!-- Card 1 -->
+  <g>
+    <rect x="0" y="0" width="308" height="132" rx="12" fill="#111822" stroke="#ffffff" stroke-opacity="0.09"/>
+    <rect x="0" y="0" width="308" height="3" rx="1.5" fill="#D9A05B"/>
+    <text x="22" y="32" class="tag" fill="#D9A05B">01 // PRODUCTION</text>
+    <text x="22" y="58" class="title">2 a.m. Resilience</text>
+    <text x="22" y="84" class="body">Systems engineered for real load, clean</text>
+    <text x="22" y="103" class="body">reconciliation, and predictable recovery.</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g>
+    <rect x="326" y="0" width="308" height="132" rx="12" fill="#111822" stroke="#ffffff" stroke-opacity="0.09"/>
+    <rect x="326" y="0" width="308" height="3" rx="1.5" fill="#5FB8A6"/>
+    <text x="348" y="32" class="tag" fill="#5FB8A6">02 // DATA</text>
+    <text x="348" y="58" class="title">Medallion Rigor</text>
+    <text x="348" y="84" class="body">Idempotent pipelines, strict quality gates,</text>
+    <text x="348" y="103" class="body">and auditable bronze-to-gold transforms.</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g>
+    <rect x="652" y="0" width="308" height="132" rx="12" fill="#111822" stroke="#ffffff" stroke-opacity="0.09"/>
+    <rect x="652" y="0" width="308" height="3" rx="1.5" fill="#D9A05B"/>
+    <text x="674" y="32" class="tag" fill="#D9A05B">03 // INTERFACE</text>
+    <text x="674" y="58" class="title">Editorial Craft</text>
+    <text x="674" y="84" class="body">High-contrast typography, intentional motion,</text>
+    <text x="674" y="103" class="body">and zero-framework frontend range.</text>
+  </g>
+</svg>

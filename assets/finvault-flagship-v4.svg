@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-label="FinVault Engine — Real-time fraud detection architecture and metrics">
+  <defs>
+    <linearGradient id="fvBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121b26"/>
+      <stop offset="100%" stop-color="#0b1017"/>
+    </linearGradient>
+    <filter id="pktGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'IBM Plex Mono', 'Courier New', monospace; }
+      .sans { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+    </style>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="0.5" y="0.5" width="959" height="319" rx="16" fill="url(#fvBg)" stroke="#D9A05B" stroke-opacity="0.28"/>
+
+  <!-- Header -->
+  <text x="28" y="36" class="mono" font-size="11" font-weight="700" fill="#D9A05B" letter-spacing="1.4">FLAGSHIP ARCHITECTURE // REAL-TIME FRAUD ENGINE</text>
+  <rect x="756" y="18" width="176" height="26" rx="13" fill="#5FB8A6" fill-opacity="0.12" stroke="#5FB8A6" stroke-opacity="0.4"/>
+  <circle cx="774" cy="31" r="4" fill="#5FB8A6">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="786" y="35" class="mono" font-size="10.5" font-weight="700" fill="#5FB8A6" letter-spacing="0.8">ACTIVE TELEMETRY</text>
+
+  <text x="28" y="70" class="serif" font-size="28" fill="#E9E7E0">FinVault Engine</text>
+  <text x="238" y="68" class="sans" font-size="14" fill="#9AA5B4">Behavioral profiling, velocity checks &amp; graph entity resolution replacing ~95% FP rules</text>
+
+  <!-- Animated Pipeline Diagram -->
+  <g>
+    <!-- Connector paths -->
+    <line x1="248" y1="138" x2="356" y2="138" stroke="#D9A05B" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 5"/>
+    <line x1="604" y1="138" x2="712" y2="138" stroke="#5FB8A6" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 5"/>
+
+    <!-- Travelling packets -->
+    <circle cx="250" cy="138" r="4.5" fill="#D9A05B" filter="url(#pktGlow)">
+      <animate attributeName="cx" values="250;354" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="606" cy="138" r="4.5" fill="#5FB8A6" filter="url(#pktGlow)">
+      <animate attributeName="cx" values="606;710" dur="1.6s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Node 1: Ingest -->
+    <rect x="28" y="98" width="220" height="80" rx="12" fill="#0a0e14" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="46" y="124" class="mono" font-size="10.5" font-weight="700" fill="#D9A05B" letter-spacing="1">01 · INGEST</text>
+    <text x="46" y="146" class="sans" font-size="15" font-weight="700" fill="#E9E7E0">Transaction Stream</text>
+    <text x="46" y="165" class="mono" font-size="11" fill="#7E8A9A">Redis Streams · 10K TPS</text>
+
+    <!-- Node 2: Engine -->
+    <rect x="356" y="98" width="248" height="80" rx="12" fill="#15202e" stroke="#D9A05B" stroke-opacity="0.55"/>
+    <text x="374" y="124" class="mono" font-size="10.5" font-weight="700" fill="#D9A05B" letter-spacing="1">02 · SCORING ENGINE</text>
+    <text x="374" y="146" class="sans" font-size="15" font-weight="700" fill="#E9E7E0">Velocity + Graph ML</text>
+    <text x="374" y="165" class="mono" font-size="11" fill="#9AA5B4">Entity resolution · Profiling</text>
+
+    <!-- Node 3: Decision -->
+    <rect x="712" y="98" width="220" height="80" rx="12" fill="#0a0e14" stroke="#5FB8A6" stroke-opacity="0.45"/>
+    <text x="730" y="124" class="mono" font-size="10.5" font-weight="700" fill="#5FB8A6" letter-spacing="1">03 · DECISION</text>
+    <text x="730" y="146" class="sans" font-size="15" font-weight="700" fill="#E9E7E0">Sub-50ms Verdict</text>
+    <text x="730" y="165" class="mono" font-size="11" fill="#7E8A9A">Approve · Step-Up · Block</text>
+  </g>
+
+  <!-- 3 KPI Tiles -->
+  <g>
+    <rect x="28" y="200" width="290" height="76" rx="10" fill="#0a0e14" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="46" y="234" class="serif" font-size="26" fill="#D9A05B">40% fewer</text>
+    <text x="46" y="258" class="sans" font-size="12.5" fill="#9AA5B4">False-positive alerts vs rule baselines</text>
+
+    <rect x="335" y="200" width="290" height="76" rx="10" fill="#0a0e14" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="353" y="234" class="serif" font-size="26" fill="#5FB8A6">&lt; 50 ms</text>
+    <text x="353" y="258" class="sans" font-size="12.5" fill="#9AA5B4">Real-time inference latency at 10K TPS</text>
+
+    <rect x="642" y="200" width="290" height="76" rx="10" fill="#0a0e14" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="660" y="234" class="serif" font-size="26" fill="#E9E7E0">$2.3M+</text>
+    <text x="660" y="258" class="sans" font-size="12.5" fill="#9AA5B4">Potential fraud prevented in pilot</text>
+  </g>
+
+  <!-- Footer Stack Bar -->
+  <text x="28" y="302" class="mono" font-size="11.5" fill="#7E8A9A" letter-spacing="0.6">STACK: TYPESCRIPT · REDIS STREAMS · POSTGRESQL · ML PIPELINES · KUBERNETES</text>
+</svg>

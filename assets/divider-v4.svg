@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="24" viewBox="0 0 960 24" role="presentation">
+  <defs>
+    <linearGradient id="pulseRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D9A05B" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#D9A05B" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#F7D4A2" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#5FB8A6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#D9A05B" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100%;100%" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;200%" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="12" x2="960" y2="12" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <line x1="0" y1="12" x2="960" y2="12" stroke="url(#pulseRule)" stroke-width="1.5"/>
+  <polygon points="480,7 485,12 480,17 475,12" fill="#0a0e14" stroke="#D9A05B" stroke-width="1.5"/>
+</svg>
