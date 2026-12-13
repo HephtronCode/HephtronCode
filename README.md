@@ -1,6 +1,6 @@
 <!--
   HephtronCode — profile README v3
-  Self-hosted SVGs (assets/hephtron-banner-v3.svg, assets/stack-badges-v2.svg);
+  Self-hosted SVGs (assets/hephtron-banner-v3.svg, assets/stack-badges-v3.svg);
   GitHub stats via github-readme-stats & streak-stats; everything else plain Markdown.
 -->
 
@@ -14,7 +14,7 @@ I build with an operator's eye: the code has to work at 2 a.m. in production,
 and the frontend has to make people stop and stare.
 
 <p align="center">
-  <img src="assets/stack-badges-v2.svg" alt="Frontend, backend, and data stack badges" width="100%" />
+  <img src="assets/stack-badges-v3.svg" alt="Frontend, backend, and data stack badges" width="100%" />
 </p>
 
 ---
