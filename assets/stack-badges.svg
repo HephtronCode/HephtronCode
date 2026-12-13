@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="44" viewBox="0 0 920 44" role="img" aria-label="Stack badges">
+  <defs>
+    <style>
+      .b { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; }
+      .l { fill: #0a0e14; }
+      .v { fill: #E9E7E0; }
+    </style>
+  </defs>
+
+  <g>
+    <rect x="0" y="0" width="96" height="36" rx="8" fill="#D9A05B"/>
+    <text x="48" y="23" text-anchor="middle" class="b l">FRONTEND</text>
+    <rect x="96" y="0" width="188" height="36" rx="0" fill="#1b2531"/>
+    <text x="190" y="23" text-anchor="middle" class="b v">React · TypeScript · Tailwind</text>
+  </g>
+
+  <g>
+    <rect x="296" y="0" width="96" height="36" rx="8" fill="#D9A05B"/>
+    <text x="344" y="23" text-anchor="middle" class="b l">BACKEND</text>
+    <rect x="392" y="0" width="196" height="36" rx="0" fill="#1b2531"/>
+    <text x="490" y="23" text-anchor="middle" class="b v">Node.js · Express · PostgreSQL</text>
+  </g>
+
+  <g>
+    <rect x="600" y="0" width="96" height="36" rx="8" fill="#D9A05B"/>
+    <text x="648" y="23" text-anchor="middle" class="b l">DATA</text>
+    <rect x="696" y="0" width="224" height="36" rx="8" fill="#1b2531"/>
+    <text x="808" y="23" text-anchor="middle" class="b v">Python · Spark · Airflow · dbt</text>
+  </g>
+</svg>

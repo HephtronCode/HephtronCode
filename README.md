@@ -1,13 +1,22 @@
 <!--
-  HephtronCode — profile README
-  One self-hosted header SVG (assets/swiss-grid.svg); everything else is
-  plain Markdown. No scripts, no inline CSS.
+  HephtronCode — profile README v2
+  Self-hosted SVGs (assets/hephtron-banner.svg, assets/stack-badges.svg);
+  everything else is plain Markdown. No scripts, no inline CSS.
   The "Recently forging" section below is rewritten by
   .github/workflows/forge-update.yml (scripts/forge-update.js).
 -->
 
 <p align="center">
-  <img src="assets/swiss-grid.svg" alt="HephtronCode — Babatunde Abu-bakr, Full-stack & Data Engineer" width="100%" />
+  <img src="assets/hephtron-banner.svg" alt="HephtronCode — Babatunde Abu-bakr, full-stack & data engineer" width="100%" />
+</p>
+
+I'm **Babatunde** — a full-stack & data engineer in Lagos, Nigeria, shipping
+fintech-grade systems that move money, keep books clean, and survive real load.
+I build with an operator's eye: the code has to work at 2 a.m. in production,
+and the frontend has to make people stop and stare.
+
+<p align="center">
+  <img src="assets/stack-badges.svg" alt="Frontend, backend, and data stack badges" width="100%" />
 </p>
 
 ---
@@ -49,6 +58,7 @@ Real-time fraud detection for financial transactions. Rule-based systems generat
 | **Panacea EMR** | Hospital management focused on clinical compliance and HIPAA-ready architecture | React 19 · Node.js · MongoDB · Docker | [Repo](https://github.com/HephtronCode/panacea-emr-project) · [Demo](https://panacea-emr-demo.vercel.app) |
 | **Vuzima Pharma Go** | Pharmaceutical operations platform with batch tracking and regulatory compliance | PostgreSQL · Redis · Docker · Node.js | [Repo](https://github.com/HephtronCode/vuzima-pharmapp) · [Demo](https://vuzima-demo.vercel.app) |
 | **codeReviewAgent-007** | AI-assisted automated code review on PR workflows | TypeScript · LLM · GitHub Actions | [Repo](https://github.com/HephtronCode/codeReviewAgent-007) · [Demo](https://codereviewagent-demo.vercel.app) |
+| **OwóPay — Concept** | Fictional Nigerian payment platform: 8-page vanilla HTML/CSS/JS site with AI-generated photography and a full design system | HTML · CSS · JS · FLUX | [Repo](https://github.com/HephtronCode/owopay-concept) · [Screenshots](https://github.com/HephtronCode/owopay-concept/tree/main/screenshots) |
 
 <details>
 <summary><b>More work</b> — dashboards, pipelines, and smaller MVPs</summary>
@@ -72,7 +82,7 @@ Real-time fraud detection for financial transactions. Rule-based systems generat
 
 | Area | Tools |
 | --- | --- |
-| Frontend | React 19 · TypeScript · Vite · Tailwind v4 · Framer Motion |
+| Frontend | React 19 · TypeScript · Vite · Tailwind v4 · Framer Motion · vanilla HTML/CSS/JS |
 | Backend | Node.js 22 · Express 5 · MongoDB · PostgreSQL · Redis · REST/GraphQL · Zod |
 | Data | Python · Apache Spark · dbt · Airflow · Databricks · SQL · ETL/ELT |
 | Cloud / DevOps | Docker · Kubernetes · GitHub Actions · AWS/GCP basics · CI/CD |
@@ -106,4 +116,4 @@ Real-time fraud detection for financial transactions. Rule-based systems generat
 
 ---
 
-<sub>One self-hosted SVG, otherwise plain Markdown · no scripts — maintained with GitHub Actions.</sub>
+<sub>Self-hosted SVGs, otherwise plain Markdown · no scripts — maintained with GitHub Actions.</sub>
