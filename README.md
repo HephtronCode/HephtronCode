@@ -1,37 +1,33 @@
 <!--
-  HephtronCode — profile README v2
-  Self-hosted SVGs (assets/hephtron-banner.svg, assets/stack-badges.svg);
-  everything else is plain Markdown. No scripts, no inline CSS.
-  The "Recently forging" section below is rewritten by
-  .github/workflows/forge-update.yml (scripts/forge-update.js).
+  HephtronCode — profile README v3
+  Self-hosted SVGs (assets/hephtron-banner-v3.svg, assets/stack-badges-v2.svg);
+  GitHub stats via shields.io; everything else plain Markdown.
+  "Recently forging" rewritten by .github/workflows/forge-update.yml (scripts/forge-update.js).
 -->
 
 <p align="center">
-  <img src="assets/hephtron-banner.svg" alt="HephtronCode — Babatunde Abu-bakr, full-stack & data engineer" width="100%" />
+  <img src="assets/hephtron-banner-v3.svg" alt="HephtronCode — Babatunde Abu-bakr, full-stack &amp; data engineer" width="100%" />
 </p>
 
-I'm **Babatunde** — a full-stack & data engineer in Lagos, Nigeria, shipping
+I'm **Babatunde Abu-bakr** — a full-stack &amp; data engineer in Lagos, Nigeria, shipping
 fintech-grade systems that move money, keep books clean, and survive real load.
 I build with an operator's eye: the code has to work at 2 a.m. in production,
 and the frontend has to make people stop and stare.
 
 <p align="center">
-  <img src="assets/stack-badges.svg" alt="Frontend, backend, and data stack badges" width="100%" />
+  <img src="assets/stack-badges-v2.svg" alt="Frontend, backend, and data stack badges" width="100%" />
 </p>
 
 ---
 
-## 🕘 Recently forging
+## 🎯 Currently focused on
 
-What I shipped last — rewritten automatically every few hours:
-
-<!-- FORGE_START -->
-- Committing: *"docs: dedicated SCREENSHOTS gallery; add customer/archived/mobile views"* to **DeskNG---CRM**
-- Committing: *"docs: update README and setup guides to reflect Airflow orchestration"* to **aureleon-analytics**
-- Committing: *"Add README screenshots"* to **sales-dashboard**
-- Committing: *"Refactor documentation and update .gitignore"* to **crypto-pipeline**
-- Committing: *"Initialize Dockerized multi-service stack with NGINX, Node.js API, and PostgreSQL"* to **Dockerized-Multi-Service-Stack**
-<!-- FORGE_END -->
+| Area | What I'm building / learning right now |
+| --- | --- |
+| **Fintech infrastructure** | Payment orchestration, real-time reconciliation, Nigerian rails (cards, transfers, USSD, POS) |
+| **Data engineering** | Medallion architectures (bronze→silver→gold), Airflow/Databricks pipelines, streaming with Redis Streams |
+| **Frontend craft** | Vanilla HTML/CSS/JS design systems, copper-on-ink editorial aesthetic, zero-framework wow moments |
+| **AI-assisted dev** | LLM-powered code review agents, spec-driven development, agentic workflows |
 
 ---
 
@@ -46,6 +42,34 @@ Real-time fraud detection for financial transactions. Rule-based systems generat
 **Stack:** TypeScript · Redis Streams · PostgreSQL · ML pipelines · Kubernetes
 
 [Repository](https://github.com/HephtronCode/FinVault-Fraud-detection-engine) · [Architecture docs](https://github.com/HephtronCode/FinVault-Fraud-detection-engine#architecture)
+
+---
+
+## 🌟 Featured concept: OwóPay
+
+A fictional Nigerian payment platform — 8-page vanilla HTML/CSS/JS site with AI-generated photography (FLUX), a copper-on-ink design system, and a complete reconciliation ledger. Built to show frontend range most portfolios lack.
+
+| Aspect | Detail |
+| --- | --- |
+| **Scope** | 8 pages: Home, Product, Get Started, Login, Signup, Pricing, FAQ, About |
+| **Stack** | Vanilla HTML/CSS/JS (zero frameworks, zero build step) |
+| **Design** | Copper-on-ink editorial; Fraunces/Public Sans/IBM Plex Mono; FLUX photography |
+| **Interactions** | Animated ledger, code tabs (cURL/Node/Python), sample key generator, auth flows |
+| **Links** | [Repo](https://github.com/HephtronCode/owopay-concept) · [Screenshots gallery](https://github.com/HephtronCode/owopay-concept/tree/main/screenshots) |
+
+---
+
+## 🕘 Recently forging
+
+What I shipped last — rewritten automatically every few hours:
+
+<!-- FORGE_START -->
+- Committing: *"docs: dedicated SCREENSHOTS gallery; add customer/archived/mobile views"* to **DeskNG---CRM**
+- Committing: *"docs: update README and setup guides to reflect Airflow orchestration"* to **aureleon-analytics**
+- Committing: *"Add README screenshots"* to **sales-dashboard**
+- Committing: *"Refactor documentation and update .gitignore"* to **crypto-pipeline**
+- Committing: *"Initialize Dockerized multi-service stack with NGINX, Node.js API, and PostgreSQL"* to **Dockerized-Multi-Service-Stack**
+<!-- FORGE_END -->
 
 ---
 
@@ -65,12 +89,12 @@ Real-time fraud detection for financial transactions. Rule-based systems generat
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| Sales Dashboard | Fintech merchant ops & reconciliation portal; custom design system, a11y-first | [Repo](https://github.com/HephtronCode/sales-dashboard) |
+| Sales Dashboard | Fintech merchant ops &amp; reconciliation portal; custom design system, a11y-first | [Repo](https://github.com/HephtronCode/sales-dashboard) |
 | Crypto Pipeline | CoinGecko ETL → MySQL warehouse → Streamlit dashboard, orchestrated with Airflow | [Repo](https://github.com/HephtronCode/crypto-pipeline) |
 | Dockerized Multi-Service Stack | Multi-container stack demonstrating service orchestration | [Repo](https://github.com/HephtronCode/Dockerized-Multi-Service-Stack) |
 | Tiny Tama | Spec-driven digital pet MVP with browser-native SQLite (Wasm) persistence | [Repo](https://github.com/HephtronCode/tiny-tama-mvp-final) · [Demo](https://tinytama-demo.vercel.app) |
-| KendariKids | Child development tracking platform; milestone monitoring & learning pathways | [Repo](https://github.com/HephtronCode/kendariKids-MVP-Project) · [Demo](https://kendarikids-demo.vercel.app) |
-| Hermes Task & Weather App | TypeScript productivity app (tasks + weather) | [Repo](https://github.com/HephtronCode/Hermes-task-and-weather-app) |
+| KendariKids | Child development tracking platform; milestone monitoring &amp; learning pathways | [Repo](https://github.com/HephtronCode/kendariKids-MVP-Project) · [Demo](https://kendarikids-demo.vercel.app) |
+| Hermes Task &amp; Weather App | TypeScript productivity app (tasks + weather) | [Repo](https://github.com/HephtronCode/Hermes-task-and-weather-app) |
 | API mini-projects | Task manager, student management, store inventory, product API backends | [task-manager](https://github.com/HephtronCode/task-manager) · [student-management](https://github.com/HephtronCode/student-management-API) · [store-inventory](https://github.com/HephtronCode/store_inventory-API) · [product-api](https://github.com/HephtronCode/Product-API-Backend) |
 | Learning track | Data Engineering Zoomcamp, LLM Zoomcamp, AI-for-Beginners coursework — foundations kept sharp | [link](https://github.com/HephtronCode?tab=repositories) |
 
@@ -89,6 +113,19 @@ Real-time fraud detection for financial transactions. Rule-based systems generat
 
 ---
 
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=HephtronCode&show_icons=true&theme=dark&hide_border=true&bg_color=0a0e14&title_color=d9a05b&text_color=e9e7e0&icon_color=5fb8a6&border_radius=8" width="48%" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HephtronCode&layout=compact&theme=dark&hide_border=true&bg_color=0a0e14&title_color=d9a05b&text_color=e9e7e0&border_radius=8" width="48%" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HephtronCode&theme=dark&hide_border=true&background=0a0e14&stroke=d9a05b&ring=5fb8a6&fire=5fb8a6&currStreakLabel=d9a05b&currStreakNum=e9e7e0&sideNums=e9e7e0&sideLabels=a6afbb&dates=a6afbb&border_radius=8" width="80%" alt="GitHub streak" />
+</p>
+
+---
+
 <details>
 <summary><b>Credentials · Writing · Connect</b></summary>
 
@@ -96,7 +133,7 @@ Real-time fraud detection for financial transactions. Rule-based systems generat
 
 | Credential | Issuer | Verification |
 | --- | --- | --- |
-| McKinsey Forward Program | McKinsey & Company | [Verify](https://www.mckinsey.com/careers/mckinsey-forward) |
+| McKinsey Forward Program | McKinsey &amp; Company | [Verify](https://www.mckinsey.com/careers/mckinsey-forward) |
 | ALX Python / Full-stack | ALX Africa / Holberton School | [Verify](https://www.alxafrica.com/) |
 | UN Peace Studies | United Nations | [Verify](https://peacekeeping.un.org/) |
 
@@ -116,4 +153,4 @@ Real-time fraud detection for financial transactions. Rule-based systems generat
 
 ---
 
-<sub>Self-hosted SVGs, otherwise plain Markdown · no scripts — maintained with GitHub Actions.</sub>
+<sub>Self-hosted SVGs, GitHub stats via shields.io/vercel, otherwise plain Markdown · no scripts — maintained with GitHub Actions.</sub>
